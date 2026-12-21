@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.gpkg
+*.duckdb
+*.osm
+raw/
+
+.DS_Store
+index_original.html
